@@ -89,3 +89,5 @@ By monitoring both the attacker and the target, we were able to observe the full
 
 This experiment highlights the vulnerability of servers to DoS attacks and the importance of implementing proper firewall rules and network protections to maintain availability and system stability.
 
+> This lab was a simple, controlled exercise to demonstrate the basic principles of a Denial of Service (DoS) attack and its impact on a server. In real-world scenarios, DoS attacks are much more complex, involving advanced techniques, larger-scale networks, and additional security measures. This exercise is intended purely for educational purposes and should never be used to target systems without explicit permission.
+
